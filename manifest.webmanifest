@@ -2,7 +2,7 @@
   "name": "Altura 120 · Exámenes AESA de dron",
   "short_name": "Altura 120",
   "description": "Guía de estudio, tests y repaso espaciado para los exámenes teóricos de AESA: A1/A3, A2 y escenarios estándar.",
-  "start_url": ".",
+  "start_url": "index.html",
   "scope": ".",
   "display": "standalone",
   "orientation": "portrait",
